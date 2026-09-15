@@ -43,7 +43,7 @@ Entrepreneur | Researcher | Inventor | Whitepapers & Patents
     <div class="publication whitepaper" style="background-color:#d4edda; border-radius:12px; padding:1rem; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition: transform 0.2s;">
     <strong>2026 | White Paper</strong>
     <p><em>AI and the Groundhog Day Problem.</em></p>
-    <p><a href="https://github.com/13742X/publications/blob/main/2026/2026-Grounghog-Day-AI.pdf)" target="_blank">PDF</a></p>
+    <p><a href="https://github.com/13742X/publications/blob/main/2026/2026-Grounghog-Day-AI.pdf" target="_blank">PDF</a></p>
   </div>
     <div class="publication whitepaper" style="background-color:#d4edda; border-radius:12px; padding:1rem; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition: transform 0.2s;">
     <strong>2026 | Essay</strong>
