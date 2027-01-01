@@ -36,9 +36,6 @@ const GDOCS   = "https://docs.google.com/document/d/";
 
 // category|year|kind|link text|title|url   (one publication per line)
 const CSV = `
-granted|2025|Granted Patent|US12468833B2|Digital storage and data transport system using file fragments assigned to data storage packets|${PATENTS}US12468833B2/en
-granted|2023|Granted Patent|US11604888B2|Digital storage and data transport system|${PATENTS}US11604888B2/en
-pending|2025|Pending Patent|US18438646|Authenticating videos using AI and blockchain technologies|${PATENTS}US20250259431A1/en
 whitepaper|2026|Essay|PDF|Coding Is a Temporary Phase: The Rise of AI-Native Software.|${BLOB}670e4e58815524b9b66acf72527b06838d5bf882/2026/2026-Coding-Is-Dead-AI-Native-Wins.pdf
 whitepaper|2026|White Paper|PDF|AI and the Groundhog Day Problem.|${MAIN}2026/2026-Grounghog-Day-AI.pdf
 whitepaper|2026|Essay|MD|How the EU’s Risk Aversion Handed Power to the U.S.|${RAW}2026/2026-How-EUs-Risk-Aversion-Handed-Power-To-The-US
@@ -58,6 +55,10 @@ whitepaper|2024|White Paper|WWW|Sharding Files for Redundancy, Security, and Pri
 whitepaper|2023|White Paper|PDF|Collective Investment Scheme Fund Administration and Management using Modular Blockchains and Tokenization|${BLOB}c3c42a2d25cc2f6c6487f356f90dbe4d9e880d19/2023/2023-CIS-Admin-White-Paper.pdf
 whitepaper|2022|White Paper|WWW|Unus Protocol - Unique Federated Digital Identification Protocol for the Risk Assessment of Natural and Unnatural Counterparty Actors|${GDOCS}e/2PACX-1vTYEJe181NQG0Fk3GzQWamRbMHfHxLsRNk8PaZFWSQbc1jhcxtx7B4fFflT1PFUgOLADmgp6lXdhdvt/pub
 whitepaper|2021|White Paper|WWW|Double Entry Contract (DEC) Accounting on a Distributed Accounting Ledger|https://accdefi.com/accdefiwhitepaper.html
+granted|2025|Granted Patent|US12468833B2|Digital storage and data transport system using file fragments assigned to data storage packets|${PATENTS}US12468833B2/en
+granted|2023|Granted Patent|US11604888B2|Digital storage and data transport system|${PATENTS}US11604888B2/en
+pending|2025|Pending Patent|US18438646|Authenticating videos using AI and blockchain technologies|${PATENTS}US20250259431A1/en
+author|2026|Author|Q Day Manifesto|Human To Ai Transition Plan For 2027|https://www.amazon.co.uk/dp/B0HX83M1CD
 whitepaper|2019|White Paper|WWW|chainKey: A Trading Venue utilizing a Pseudo Deterministic Holistic Decentralized Identification System and Zero Knowledge Cold Storage|${GDOCS}18IngvlgA_noR6FTFOEp0nq4o1roUQwd3J-LJdSns9-I/
 `;
 
