@@ -58,7 +58,7 @@ whitepaper|2021|White Paper|WWW|Double Entry Contract (DEC) Accounting on a Dist
 granted|2025|Granted Patent|US12468833B2|Digital storage and data transport system using file fragments assigned to data storage packets|${PATENTS}US12468833B2/en
 granted|2023|Granted Patent|US11604888B2|Digital storage and data transport system|${PATENTS}US11604888B2/en
 pending|2025|Pending Patent|US18438646|Authenticating videos using AI and blockchain technologies|${PATENTS}US20250259431A1/en
-author|2026|Author|Q Day Manifesto|Human To Ai Transition Plan For 2027|https://www.amazon.co.uk/dp/B0HX83M1CD
+author|2026|Author|Q Day Manifesto|Human To AI Transition Plan For 2027|https://www.amazon.co.uk/dp/B0HX83M1CD
 whitepaper|2019|White Paper|WWW|chainKey: A Trading Venue utilizing a Pseudo Deterministic Holistic Decentralized Identification System and Zero Knowledge Cold Storage|${GDOCS}18IngvlgA_noR6FTFOEp0nq4o1roUQwd3J-LJdSns9-I/
 `;
 
